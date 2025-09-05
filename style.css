@@ -1,0 +1,118 @@
+.btn {
+  padding: 12px 18px;
+  background-color: dodgerblue;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  transition-property: background-color, color, border-radius;
+  transition-duration: 2s;
+}
+
+.btn:hover {
+  background-color: tomato;
+  color: #333;
+  border-radius: 50%;
+}
+
+.box {
+  height: 60px;
+  width: 250px;
+  background-color: goldenrod;
+  border-radius: 10px;
+  transition-property: width;
+  transition-duration: 5s;
+}
+
+.box:hover {
+  width: 100%;
+}
+
+.move {
+  width: 100px;
+  padding: 15px 18px;
+  border-radius: 10px;
+  background-color: tomato;
+  color: #fff;
+  cursor: pointer;
+  margin: 10px;
+  text-align: center;
+  transition-property: translate();
+  transition-duration: 2s;
+  transition-delay: 1s;
+}
+
+#ease {
+  transition-timing-function: ease;
+}
+
+#ease:hover {
+  transform: translate(600px, 0);
+}
+
+#ease-in {
+  transition-timing-function: ease-in;
+}
+
+#ease-in:hover {
+  transform: translate(600px, 0);
+}
+
+#linear {
+  transition-timing-function: linear;
+}
+
+#linear:hover {
+  transform: translate(600px, 0);
+}
+
+#ease-out {
+  transition-timing-function: ease-out;
+}
+
+#ease-out:hover {
+  transform: translate(600px, 0);
+}
+
+#ease-in-out {
+  transition-timing-function: ease-in-out;
+}
+
+#ease-in-out:hover {
+  transform: translate(600px, 0);
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: black;
+  padding: 15px;
+}
+
+.icons i {
+  font-size: 30px;
+  cursor: pointer;
+  transition-property: scale();
+  transition-duration: 1s;
+}
+
+.icons i:hover {
+  transform: scale(1.4);
+}
+.fa-playstation {
+  color: goldenrod;
+}
+
+.fa-xbox {
+  color: greenyellow;
+}
+
+.fa-android {
+  color: green;
+}
+
+.fa-apple {
+  color: lightgrey;
+}
